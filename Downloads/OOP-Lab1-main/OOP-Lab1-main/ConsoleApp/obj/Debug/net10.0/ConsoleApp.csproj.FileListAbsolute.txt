@@ -1,0 +1,14 @@
+C:\Users\vaddy\Desktop\Reports_End_doc\Learn_TNTU\OOP\LAB_1\OOP_Lab_1\ConsoleApp\bin\Debug\net10.0\ConsoleApp.exe
+C:\Users\vaddy\Desktop\Reports_End_doc\Learn_TNTU\OOP\LAB_1\OOP_Lab_1\ConsoleApp\bin\Debug\net10.0\ConsoleApp.deps.json
+C:\Users\vaddy\Desktop\Reports_End_doc\Learn_TNTU\OOP\LAB_1\OOP_Lab_1\ConsoleApp\bin\Debug\net10.0\ConsoleApp.runtimeconfig.json
+C:\Users\vaddy\Desktop\Reports_End_doc\Learn_TNTU\OOP\LAB_1\OOP_Lab_1\ConsoleApp\bin\Debug\net10.0\ConsoleApp.dll
+C:\Users\vaddy\Desktop\Reports_End_doc\Learn_TNTU\OOP\LAB_1\OOP_Lab_1\ConsoleApp\bin\Debug\net10.0\ConsoleApp.pdb
+C:\Users\vaddy\Desktop\Reports_End_doc\Learn_TNTU\OOP\LAB_1\OOP_Lab_1\ConsoleApp\obj\Debug\net10.0\ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vaddy\Desktop\Reports_End_doc\Learn_TNTU\OOP\LAB_1\OOP_Lab_1\ConsoleApp\obj\Debug\net10.0\ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\vaddy\Desktop\Reports_End_doc\Learn_TNTU\OOP\LAB_1\OOP_Lab_1\ConsoleApp\obj\Debug\net10.0\ConsoleApp.AssemblyInfo.cs
+C:\Users\vaddy\Desktop\Reports_End_doc\Learn_TNTU\OOP\LAB_1\OOP_Lab_1\ConsoleApp\obj\Debug\net10.0\ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\vaddy\Desktop\Reports_End_doc\Learn_TNTU\OOP\LAB_1\OOP_Lab_1\ConsoleApp\obj\Debug\net10.0\ConsoleApp.dll
+C:\Users\vaddy\Desktop\Reports_End_doc\Learn_TNTU\OOP\LAB_1\OOP_Lab_1\ConsoleApp\obj\Debug\net10.0\refint\ConsoleApp.dll
+C:\Users\vaddy\Desktop\Reports_End_doc\Learn_TNTU\OOP\LAB_1\OOP_Lab_1\ConsoleApp\obj\Debug\net10.0\ConsoleApp.pdb
+C:\Users\vaddy\Desktop\Reports_End_doc\Learn_TNTU\OOP\LAB_1\OOP_Lab_1\ConsoleApp\obj\Debug\net10.0\ConsoleApp.genruntimeconfig.cache
+C:\Users\vaddy\Desktop\Reports_End_doc\Learn_TNTU\OOP\LAB_1\OOP_Lab_1\ConsoleApp\obj\Debug\net10.0\ref\ConsoleApp.dll
